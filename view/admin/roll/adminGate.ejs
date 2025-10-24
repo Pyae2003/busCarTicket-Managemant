@@ -1,0 +1,40 @@
+<div class="mainsetion">
+    <section class="ticket-section">
+        <h2>Admin Part</h2>
+        
+    
+        <div class="ticket-container">
+          <table>
+            <thead>
+              <tr>
+                <th>No.</th>
+                <th>Trip</th>
+                <th>Departure Date</th>
+                <th>Time</th>
+                <th>Price</th>
+                <th>Buy</th>
+              </tr>
+            </thead>
+          <% info.map((data,ind)=>{ %>
+  
+              <tbody>
+                <tr>
+                  <td><%= (ind + 1) %></td>
+                  <td><%= data.Trip %></td>
+                  <td><%= data.DepartureDate.toLocaleDateString()%></td>
+                  <td><%= data.DepartureTime %></td>
+                  <td><%= data.Price %></td>
+                  <td>
+                    <a href="/admin/destinations/<%= gate %>/update/<%= data.id %>" class="buy-btn">Update</a>
+                    <a href="/admin/destinations/<%= gate %>/delete/<%= data.id %>" class="buy-btn">Delete</a>
+                  </td>
+                </tr>
+              </tbody>
+          <% }) %>
+        </table>
+        </div>
+        <div class="forCreate">
+            <a href="/admin/destinations/<%= gate %>/create" class="buy-btn">Create</a>
+        </div>
+      </section>
+</div>

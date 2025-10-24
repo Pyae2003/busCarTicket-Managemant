@@ -1,0 +1,19 @@
+<% info.map((data,ind) =>{ %>
+  <div class="card balance">
+    <h4>Ticket</h4>
+    <div class="updateanddelete">
+      <a href="/delete/<%= data.id %>" class="delete">Cancel</a>
+    </div>
+    <table>
+
+      <tr>
+        <td><span><%= (ind +1) %>. <%= data.firstName %> <%= data.lastName %></span></td>
+        <td><span><%= data.Date.toLocaleDateString() %></span></td>
+        <td>Seed : <span><%= data.Seed %></span></td>
+        <td>Time : <span><%= data.Time  %></span></td>
+        <td>Trip : <span><%= data.Trip  %></span></td>
+        <td>Price : <span><%= data.Price  %></span></td>
+    </tr>
+    </table>
+  </div>
+    <% }) %>

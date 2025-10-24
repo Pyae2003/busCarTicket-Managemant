@@ -1,0 +1,35 @@
+<div class="mainsetion">
+    <section class="ticket-section">
+        <h2>Available Tickets <%= gate  %></h2>
+    
+        <div class="ticket-container">
+          <table>
+            <thead>
+              <tr>
+                <th>No.</th>
+                <th>Trip</th>
+                <th>Departure Date</th>
+                <th>Time</th>
+                <th>Price</th>
+                <th>Buy</th>
+              </tr>
+            </thead>
+          <% info.map((data,ind)=>{ %>
+  
+              <tbody>
+                <tr>
+                  <td><%= (ind + 1) %></td>
+                  <td><%= data.Trip %></td>
+                  <td><%= data.DepartureDate.toLocaleDateString()%></td>
+                  <td><%= data.DepartureTime %></td>
+                  <td><%= data.Price %></td>
+                  <td>
+                    <a href="/destinations/<%=gate%>/buying/seats/<%= data.id %>" class="buy-btn">Buy Now</a>
+                  </td>
+                </tr>
+              </tbody>
+          <% }) %>
+        </table>
+        </div>
+      </section>
+</div>

@@ -1,0 +1,28 @@
+<div class="fuckYou">
+  <div class="form-container">
+    <div class="form-header">
+      <h2>🧾 Add New Service</h2>
+      <p>Enter details for your new service page</p>
+    </div>
+
+    <form action="/admin/services/create" method="POST">
+      <div>
+        <label for="serviceName">Service Name</label>
+        <input type="text" id="serviceName" name="serviceName" placeholder="Enter service name" required>
+      </div>
+
+      <div>
+        <label for="servicePage">Service Page</label>
+        <input type="text" id="servicePage" name="servicePage" placeholder="Enter service page" required>
+      </div>
+
+      <div>
+        <label for="imagePath">Image Path</label>
+        <input type="text" id="imagePath" name="imagePath" placeholder="e.g. /images/service1.jpg" required>
+      </div>
+
+      <button type="submit">Submit Service</button>
+    </form>
+  </div>
+
+</div>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/css/style.css">
+  <% if (typeof cssFile != "undefined"){%>
+    <link rel="stylesheet" href="/css/<%=cssFile%>">
+  <% } %>
+  <% if(typeof newcss !== "undefined"){ %>
+    <link rel="stylesheet" href="/css/<%=newcss%>">
+  <% }else{ %>
+    <link rel="stylesheet" href="/css/dashboard.css">
+  <% } %>
+</head>
+<body>
+      <!-- Navbar -->
+   <header class="navbar">
+     <div class="logo">BB<span>P</span></div>
+      <nav>
+        <ul>
+          <li><a href="#">Browse Tours</a></li>
+          <li><a href="#">Trip Essentials</a></li>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </nav>
+      <% if(user){ %>
+        <div class="profile">
+          <a href="/profile"><i class="fa-solid fa-user"></i></a>
+        </div>
+      <% } else{ %>
+         <% if(typeof button == "undefined"){ %>
+          <button class="contact-btn"><a href="/signin">Sign In</a></button>
+        <% }else{ %>
+          <button class="contact-btn"><a href="/signup">Sign Up</a></button>
+        <% } %>
+      <% } %>
+   </header>
+   <%- body %>
+
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+   */
+   .leepalpotkwar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f2f4f8;
+  }
+  
+  .profile-card {
+    background: #fff;
+    width: 320px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .header {
+    background: #1e90ff;
+    color: white;
+    padding: 10px;
+    font-weight: 500;
+  }
+  
+  .profile-info {
+    padding: 20px;
+  }
+  
+  .profile-pic {
+    font-size: 100px !important;
+    height: 100px !important;
+    border-radius: 50% !important;
+    object-fit: cover o !important;
+    margin-bottom: 10px;
+  }
+  
+  .role {
+    color: gray;
+    margin-bottom: 15px;
+    font-size: 14px;
+  }
+  
+  .stats {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #f9fafb;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+  
+  .stats div {
+    flex: 1;
+    margin-bottom: 10px;
+  }
+  
+  .stats p {
+    color: gray;
+    font-size: 13px;
+  }
+
+  .stats button a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .follow-btn {
+    background: white;
+    color: #1e90ff;
+    border: 1.5px solid #1e90ff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .follow-btn:hover {
+    background: #1e90ff;
+    color: white;
+  }
+  
+  .footer {
+    background: #1e90ff;
+    color: white;
+    padding: 8px;
+    font-size: 14px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 400px) {
+    .profile-card {
+      width: 90%;
+    }
+  }
+  

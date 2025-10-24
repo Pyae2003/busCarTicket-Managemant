@@ -1,0 +1,27 @@
+<!-- Featured Tours Section -->
+<section class="featured-tours">
+    <h2>Admin Part</h2>
+    <div class="adminbutton">
+      <button class="view-btn"><a href="/services/back">Bact To Home</a></button>
+      <button class="view-btn"><a href="/admin/services/create">Create</a></button>
+    </div>
+  
+   <% info.forEach((item) =>{%>
+    <div class="tour-container">
+      <!-- Tour Card 1 -->
+      <div class="tour-card">
+        <div class="tour-image" style="background-image: url('<%= item.image_path%>');">
+        </div>
+        <div class="tour-details">
+          <p class="difficulty"><%= item.ServiceName %></p>
+          <p class="desc">
+            <%= item.ServicePage %>
+          </p>
+        </div>
+        <div class="adminupdatandDelete">
+            <button class="view-btn Update"><a href="/admin/services/update/<%= item.id %>">Update</a></button>
+            <button class="view-btn Delete"><a href="/admin/services/delete/<%= item.id %>">Delete</a></button>
+        </div>
+      </div>
+   <% }) %>
+  </section>

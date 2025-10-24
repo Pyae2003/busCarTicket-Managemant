@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+  }
+  
+  body {
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+  }
+
+  header{
+    margin-bottom: 50px;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+  }
+  
+  .logo ,.profile{
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .logo span {
+    color: #ff6b35;
+  }
+
+  
+  .navbar ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+  
+  .navbar a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+  }
+  
+
+  .profile{
+    padding: 0;
+    margin: 0 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: #eaecea;
+  }
+
+  .profile img{
+    border-radius: 50%;
+    width: 30px ;
+    height: 20px;
+    
+  }
+
+  .contact-btn{
+  
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff6b35;
+    color: #fff;
+  }
+
+  .contact-btn a{
+    text-decoration: none;
+    color: inherit;;
+  }
+  
+  .contact-btn:hover {
+    background-color: #e85c2b;
+  }

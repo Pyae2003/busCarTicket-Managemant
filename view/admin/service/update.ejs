@@ -1,0 +1,30 @@
+<div class="fucking">
+
+    <div class="form-container">
+        <div class="form-header">
+          <h2>🧾 Update Current  Service</h2>
+          <p>Enter details for your Current service page.</p>
+        </div>
+    
+        <form action="/admin/services/update/<%= info[0].id %>" method="POST">
+          <div>
+            <label for="serviceName">Service Name</label>
+            <input type="text" id="serviceName" name="serviceName" placeholder="Enter service name" required>
+          </div>
+    
+          <div>
+            <label for="servicePage">Service Page</label>
+            <input type="text" id="servicePage" name="servicePage" placeholder="Enter service page URL or route" required>
+          </div>
+    
+          <div>
+            <label for="imagePath">Image Path</label>
+            <input type="text" id="imagePath" name="imagePath" placeholder="e.g. /images/service1.jpg" required>
+          </div>
+    
+          <button type="submit">Update</button>
+          <button type="button">Back</button>
+        </form>
+      </div>
+
+</div>

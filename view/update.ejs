@@ -1,0 +1,103 @@
+<div class="buying-container">
+    <h2>🚌 Select Your Bus Seat</h2>
+  
+    <div class="date-time">
+      <div class="input-group">
+        <label for="travelDate">Travel Date</label>
+        <input type="date" id="travelDate">
+      </div>
+  
+      <div class="input-group">
+        <label for="travelTime">Departure Time</label>
+        <select id="travelTime">
+          <option value="">Select Time</option>
+          <option>6:00 AM</option>
+          <option>8:00 AM</option>
+          <option>10:00 AM</option>
+          <option>1:00 PM</option>
+          <option>3:00 PM</option>
+          <option>5:00 PM</option>
+        </select>
+      </div>
+    </div>
+  
+    <div class="bus-seats">
+      <h3>Choose Your Seat</h3>
+      <div class="seats-grid">
+        <div class="seat-row">
+          <label class="seat"><input type="checkbox" value="1A">1A</label>
+          <label class="seat"><input type="checkbox" value="1B">1B</label>
+          <div class="aisle"></div>
+          <label class="seat"><input type="checkbox" value="1C">1C</label>
+          <label class="seat"><input type="checkbox" value="1D">1D</label>
+        </div>
+        <div class="seat-row">
+          <label class="seat"><input type="checkbox" value="2A">2A</label>
+          <label class="seat"><input type="checkbox" value="2B">2B</label>
+          <div class="aisle"></div>
+          <label class="seat"><input type="checkbox" value="2C">2C</label>
+          <label class="seat"><input type="checkbox" value="2D">2D</label>
+        </div>
+        <div class="seat-row">
+          <label class="seat"><input type="checkbox" value="3A">3A</label>
+          <label class="seat"><input type="checkbox" value="3B">3B</label>
+          <div class="aisle"></div>
+          <label class="seat"><input type="checkbox" value="3C">3C</label>
+          <label class="seat"><input type="checkbox" value="3D">3D</label>
+        </div>
+      </div>
+    </div>
+  
+    <div class="confirm-section">
+      <button class="confirm-btn">Confirm Booking</button>
+    </div>
+  </div>
+  <!-- <script>
+   
+    document.querySelector(".confirm-btn").addEventListener("click", async() => {
+      const time = "<%= info[0].DepartureTime%>";
+      const date = "<%= info[0].DepartureDate%>";
+      const price = "<%= info[0].Price%>";
+      const trip =  "<%= info[0].Trip%>";
+      const fname = "<%= fname %>";
+      const lname = "<%= lname %>";
+
+    
+
+     console.log(time,date,fname,lname)
+      const selectedSeats = Array.from(document.querySelectorAll('input[type="checkbox"]:checked'))
+                                .map(cb => cb.value);
+  
+      if(selectedSeats.length === 0){
+                alert("Please select the seats!");
+                return;
+      }else{
+         try{
+            
+             const res = await fetch("http://localhost:4000/destinations/yangongate/buying/seeds",{
+              method:"POST" ,
+              headers : {"Content-type" : "application/json"},
+              body : JSON.stringify({
+                fname : fname,
+                lname :lname,
+                date : date,
+                time : time,
+                selectedSeats : selectedSeats,
+                price : price,
+                trip:trip
+              })
+
+            })
+
+            if(res.ok){
+               window.location.href ="/destinations";
+               alert("Done✅")
+            }
+
+         }catch(error){
+          console.log("Server Error!",error)
+         }
+      }
+    });
+  </script> -->
+  

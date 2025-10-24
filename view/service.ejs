@@ -1,0 +1,24 @@
+<div class="alllee">
+ <!-- <-- Featured Tours Section -->
+<section class="featured-tours">
+    <h2>SERVICES</h2>
+    <div class="userSevice">
+      <button class="view-btn"><a href="/services/back">Bact To Home</a></button>
+    </div>
+  
+   <% info.forEach((item) =>{%>
+    <div class="tour-container">
+      <!-- Tour Card 1 -->
+      <div class="tour-card">
+        <div class="tour-image" style="background-image: url('<%= item.image_path%>');">
+        </div>
+        <div class="tour-details">
+          <p class="difficulty"><%= item.ServiceName %></p>
+          <p class="desc">
+            <%= item.ServicePage %>
+          </p>
+        </div>
+      </div>
+   <% }) %>
+  </section>
+</div>

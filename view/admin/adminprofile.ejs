@@ -1,0 +1,28 @@
+<div class="leepalpotkwar">
+    <div class="profile-card">
+        <div class="header">Welcome,<%= info[0].FirstName %> <%= info[0].LastName %></div>
+    
+        <div class="profile-info">
+          <i class="fa-solid fa-user profile-pic"></i>
+
+          <h2><%= info[0].FirstName  %> <%= info[0].LastName  %></h2>
+          <p class="role"><%= info[0].Email %></p>
+    
+          <div class="stats">
+            <div>
+              <h5>Phone : </h5>
+              <p><%= info[0].Phone  %></p>
+            </div>
+            <div>
+              <h5>Address : </h5>
+              <p><%= info[0].address %></p>
+            </div>
+    
+    
+          <button class="follow-btn"><a href="/profile/back">Back to Home</a></button>
+        </div>
+    
+        <div class="footer"><a href="/profiles/logout">log out</a></div>
+      </div>
+    
+</div>

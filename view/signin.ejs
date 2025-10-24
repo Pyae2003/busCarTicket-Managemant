@@ -1,0 +1,25 @@
+<div class="lee">
+  <div class="background"></div>
+
+  <div class="card">
+    <div class="logo">🪶 BB<span>P</span></div>
+    <h2>Sign in with email</h2>
+    <p class="subtitle">Enjoy personalized trips, secure bookingsm, and 24/7 support with BBP.</p>
+    <% if(error){ %>
+      <div class="err"><%=error %></div>
+    <% } %>
+    <form action="/signin" method="post">
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <a href="#" class="forgot">Forgot password?</a>
+      <button type="submit" class="btn-primary">Get Started</button>
+    </form>
+
+    <p class="divider">or sign in with</p>
+
+    <div class="social-login">
+      <button class="google">G</button>
+      <button class="apple"></button>
+    </div>
+  </div>
+</div>
